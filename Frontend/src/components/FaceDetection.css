@@ -1,0 +1,29 @@
+.Moody-area {
+  width: 40%;
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.Mood {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  width: 25rem;
+  height: 15rem;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+button {
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  border: 0cap;
+  background-color: rgb(28, 24, 24);
+  font-size: medium;
+  letter-spacing: 1px;
+}
